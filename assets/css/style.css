@@ -1,0 +1,137 @@
+:root {
+  --cor-primaria: #C8553D;
+  --cor-primaria-escura: #A94430;
+  --cor-secundaria: #F28F3B;
+  --cor-fundo: #FFF8F0;
+  --cor-superficie: #FFFDF9;
+  --cor-texto: #2D2A26;
+  --cor-destaque: #588157;
+  --cor-borda: #EBDCCB;
+
+  --cat-doce: #E07A9B;
+  --cat-salgado: #D98324;
+  --cat-bebida: #2F7391;
+
+  --bs-primary: var(--cor-primaria);
+  --bs-primary-rgb: 200, 85, 61;
+  --bs-body-bg: var(--cor-fundo);
+  --bs-body-color: var(--cor-texto);
+  --bs-body-font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bs-border-color: var(--cor-borda);
+  --bs-link-color: var(--cor-primaria);
+  --bs-link-hover-color: var(--cor-primaria-escura);
+  --bs-link-color-rgb: 200, 85, 61;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, .modal-title, .login-frase {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 700;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-bg: var(--cor-primaria-escura);
+  --bs-btn-hover-border-color: var(--cor-primaria-escura);
+  --bs-btn-active-bg: #923a29;
+  --bs-btn-active-border-color: #923a29;
+  --bs-btn-focus-shadow-rgb: 200, 85, 61;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-bg: var(--cor-primaria);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-active-bg: var(--cor-primaria);
+  --bs-btn-active-border-color: var(--cor-primaria);
+  --bs-btn-focus-shadow-rgb: 200, 85, 61;
+}
+.btn-outline-secondary {
+  --bs-btn-color: #6b625a;
+  --bs-btn-border-color: var(--cor-borda);
+  --bs-btn-hover-bg: #f3e6d6;
+  --bs-btn-hover-color: var(--cor-texto);
+  --bs-btn-hover-border-color: var(--cor-borda);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 .25rem rgba(200, 85, 61, .2);
+}
+.form-control, .form-select { background-color: var(--cor-superficie); }
+.form-label { font-weight: 500; }
+
+.app-navbar {
+  background: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+}
+.app-navbar .nav-link { color: var(--cor-texto); border-radius: .5rem; }
+.app-navbar .nav-link.active { color: var(--cor-primaria); font-weight: 700; }
+.app-footer { border-top: 1px solid var(--cor-borda); }
+
+.card {
+  background: var(--cor-superficie);
+  border-color: var(--cor-borda);
+  border-radius: .9rem;
+  overflow: hidden;
+}
+.receita-card { transition: box-shadow .2s ease; }
+.receita-card:hover { box-shadow: 0 .5rem 1.25rem rgba(45, 42, 38, .1); }
+.receita-card .card-img-top { height: 140px; object-fit: cover; }
+.card-footer { background: transparent; border-top-color: var(--cor-borda); }
+.card-header { border-bottom: 0; }
+
+.cat-doce    { background: var(--cat-doce);    color: var(--cor-texto); }
+.cat-salgado { background: var(--cat-salgado); color: var(--cor-texto); }
+.cat-bebida  { background: var(--cat-bebida);  color: #fff; }
+
+.card-title {
+  overflow-wrap: anywhere;
+}
+
+.filtros .btn { font-size: .9rem; }
+
+.modal-content {
+  background: var(--cor-superficie);
+  border-radius: 1rem;
+}
+.secao-receita {
+  color: var(--cor-primaria);
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+.lista-ingredientes {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+.lista-ingredientes li { margin-bottom: .3rem; padding-left: .2rem; }
+.lista-ingredientes li::marker { color: var(--cor-secundaria); }
+.texto-receita {
+  white-space: pre-line;      
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+.modal-title { overflow-wrap: anywhere; }
+
+.estado-vazio img { max-width: 100%; height: auto; }
+
+.login-side {
+  background: url('../img/login-bg.svg') center / cover no-repeat;
+  color: #FFF8F0;
+}
+.login-frase {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  max-width: 14ch;
+  margin: 0;
+}
+.login-box { max-width: 380px; }
+
+.alert { border-radius: .75rem; }
