@@ -22,15 +22,19 @@ if (!function_exists('renderAlerta')) {
     function renderAlerta(): void
     {
         $sucessos = [
-            'cadastrada' => 'Receita cadastrada com sucesso!',
-            'atualizada' => 'Receita atualizada com sucesso!',
-            'excluida'   => 'Receita excluída.',
+            'cadastrada'   => 'Receita cadastrada com sucesso!',
+            'atualizada'   => 'Receita atualizada com sucesso!',
+            'excluida'     => 'Receita excluída.',
+            'conta_criada' => 'Conta criada com sucesso! Faça login para continuar.',
         ];
         $erros = [
-            'credenciais'    => 'E-mail ou senha incorretos.',
-            'dados'          => 'Confira os campos: título de até 150 caracteres, categoria, tempo de no mínimo 1 minuto, ingredientes e modo de preparo são obrigatórios.',
-            'id'             => 'Receita inválida.',
-            'naoencontrada'  => 'Receita não encontrada.',
+            'credenciais'       => 'E-mail ou senha incorretos.',
+            'dados'             => 'Confira os campos: título de até 150 caracteres, categoria, tempo de no mínimo 1 minuto, ingredientes e modo de preparo são obrigatórios.',
+            'id'                => 'Receita inválida.',
+            'naoencontrada'     => 'Receita não encontrada.',
+            'cadastro_dados'    => 'Confira os campos: nome (até 100 caracteres), e-mail válido (até 150 caracteres) e senha com pelo menos 6 caracteres são obrigatórios.',
+            'email_existente'   => 'Já existe uma conta cadastrada com este e-mail.',
+            'senhas_diferentes' => 'As senhas informadas não conferem.',
         ];
 
         $s = $_GET['sucesso'] ?? null;
