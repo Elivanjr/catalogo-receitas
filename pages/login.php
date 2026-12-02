@@ -43,6 +43,9 @@ include __DIR__ . '/../includes/header.php';
                     </div>
                     <button type="submit" class="btn btn-primary w-100 py-2">Entrar</button>
                 </form>
+                <p class="text-center text-muted mt-4 mb-0">
+                    Ainda não tem conta? <a href="cadastra.php">Criar conta</a>
+                </p>
             </div>
         </div>
     </div>

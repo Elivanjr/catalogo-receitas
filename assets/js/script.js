@@ -45,6 +45,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  document.querySelectorAll('[data-confirma]').forEach((campo) => {
+    const original = document.querySelector(campo.dataset.confirma);
+    if (!original) return;
+    const validar = () => campo.setCustomValidity(campo.value !== original.value ? 'As senhas não coincidem.' : '');
+    campo.addEventListener('input', validar);
+    original.addEventListener('input', validar);
+  });
+
   const botoesFiltro = document.querySelectorAll('[data-filtro]');
   const colunas = document.querySelectorAll('.receita-col');
   botoesFiltro.forEach((botao) => {

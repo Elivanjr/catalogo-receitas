@@ -17,19 +17,19 @@ if (!preg_match('/^.{1,100}$/us', $nome)
     || filter_var($email, FILTER_VALIDATE_EMAIL) === false
     || !preg_match('/^.{1,150}$/us', $email)
     || !preg_match('/^.{6,}$/us', $senha)) {
-    header('Location: ../pages/cadastro.php?erro=cadastro_dados');
+    header('Location: ../pages/cadastra.php?erro=cadastro_dados');
     exit;
 }
 
 if ($temConfirmacao && $senha !== $confirmarSenha) {
-    header('Location: ../pages/cadastro.php?erro=senhas_diferentes');
+    header('Location: ../pages/cadastra.php?erro=senhas_diferentes');
     exit;
 }
 
 $consulta = $conexao->prepare('SELECT id FROM usuarios WHERE email = :email LIMIT 1');
 $consulta->execute(['email' => $email]);
 if ($consulta->fetch()) {
-    header('Location: ../pages/cadastro.php?erro=email_existente');
+    header('Location: ../pages/cadastra.php?erro=email_existente');
     exit;
 }
 
@@ -46,7 +46,7 @@ try {
     ]);
 } catch (PDOException $e) {
     if ((string) $e->getCode() === '23000') {
-        header('Location: ../pages/cadastro.php?erro=email_existente');
+        header('Location: ../pages/cadastra.php?erro=email_existente');
         exit;
     }
     throw $e;
